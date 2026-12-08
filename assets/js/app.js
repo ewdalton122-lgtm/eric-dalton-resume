@@ -80,7 +80,7 @@
   });
   safe('film', () => {
     const src = document.body.dataset.film; if (!src) return;
-    const btn = $('[data-film]'); btn.hidden = false;
+    const btn = $('button[data-film]'); if (!btn) return; btn.hidden = false;
     const loop = $('[data-hero-loop]'); if (loop && !RM && innerWidth > 700) { loop.src = src.replace('eric-dalton-career.mp4', 'hero-loop.mp4'); loop.play().catch(() => {}); }
     const th = $('#theater'), v = $('video', th);
     btn.addEventListener('click', () => { if (!v.src) { v.src = src; const tr = document.createElement('track'); tr.kind = 'captions'; tr.srclang = 'en'; tr.label = 'English'; tr.src = src.replace('.mp4', '.vtt'); tr.default = false; v.appendChild(tr); v.poster = src.replace('.mp4', '-poster.webp'); } openModal(th); v.play().catch(() => {}); });
