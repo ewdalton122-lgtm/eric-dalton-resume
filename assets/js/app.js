@@ -15,22 +15,63 @@
     if (G && ST) { lenis.on('scroll', ST.update); G.ticker.add(t => lenis.raf(t * 1000)); G.ticker.lagSmoothing(0); }
     else { const raf = t => { lenis.raf(t); requestAnimationFrame(raf); }; requestAnimationFrame(raf); }
   });
-  const goTo = (el) => { if (!el) return; lenis ? lenis.scrollTo(el, { offset: -80 }) : el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' }); };
-  $$('a[href^="#"]').forEach(a => a.addEventListener('click', e => { const id = a.getAttribute('href'); if (id.length < 2) return; const t = $(id); if (!t) return; e.preventDefault(); closeDrawer(); goTo(t); history.replaceState(null, '', id); }));
+  // ---------- chapters (tabbed pages) ----------
+  const chapters = $$('.chapter'), tabs = $$('[data-tab]');
+  const toTop = () => { lenis ? lenis.scrollTo(0, { immediate: true }) : scrollTo(0, 0); };
+  let current = null;
+  const show = (ch) => {
+    if (!ch || ch === current) return false;
+    chapters.forEach(c => c.classList.toggle('active', c === ch));
+    tabs.forEach(t => { const on = t.dataset.tab === ch.dataset.ch; t.classList.toggle('active', on); t.setAttribute('aria-selected', on); });
+    current = ch; toTop();
+    document.title = (ch.dataset.ch === 'overview' ? '' : ch.getAttribute('aria-label') + ' · ') + 'Eric Dalton — Lead Solutions Engineer, Salesforce';
+    requestAnimationFrame(() => { ST && ST.refresh(); window.dispatchEvent(new Event('chapter:show')); });
+    return true;
+  };
+  const scrollToEl = (el) => { lenis ? lenis.scrollTo(el, { offset: -90 }) : el.scrollIntoView({ behavior: RM ? 'auto' : 'smooth', block: 'start' }); };
+  const goTo = (el) => {
+    if (!el) return; const ch = el.closest('.chapter');
+    const changed = show(ch);
+    if (ch && el.id === ch.dataset.anchor) { if (!changed) toTop(); return; }
+    setTimeout(() => scrollToEl(el), changed ? 120 : 0);
+  };
+  const route = (hash, push) => {
+    const id = (hash || '').replace(/^#/, '');
+    const el = (id && document.getElementById(id)) || $('#top');
+    goTo(el);
+    if (push && location.hash !== '#' + id) history.pushState(null, '', '#' + id);
+  };
+  document.addEventListener('click', e => {
+    const a = e.target.closest('a[href^="#"]'); if (!a) return;
+    const h = a.getAttribute('href'); if (h.length < 2 || h === '#main') return;
+    if (!document.getElementById(h.slice(1))) return;
+    e.preventDefault(); closeDrawer(); route(h, true);
+  });
+  addEventListener('popstate', () => route(location.hash, false));
+  document.addEventListener('click', e => { if (e.target.closest('[data-top]')) { e.preventDefault(); lenis ? lenis.scrollTo(0) : scrollTo({ top: 0, behavior: 'smooth' }); } });
+  route(location.hash, false);
 
   // ---------- nav / progress ----------
   safe('nav', () => {
     const nav = $('#nav'), bar = $('.progress');
     const on = () => { const y = scrollY, h = document.documentElement.scrollHeight - innerHeight; nav.classList.toggle('scrolled', y > 40); bar.style.setProperty('--p', h > 0 ? y / h : 0); };
     addEventListener('scroll', on, { passive: true }); on();
-    const links = $$('[data-nav]');
-    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) links.forEach(l => l.classList.toggle('active', l.dataset.nav === e.target.id)); }), { rootMargin: '-45% 0px -50% 0px' });
-    links.forEach(l => { const s = document.getElementById(l.dataset.nav); s && io.observe(s); });
+    addEventListener('chapter:show', on);
   });
   const drawer = $('#drawer');
   function closeDrawer() { drawer && drawer.classList.remove('open'); }
   $('[data-drawer]')?.addEventListener('click', () => drawer.classList.add('open'));
   $('[data-drawer-close]')?.addEventListener('click', closeDrawer);
+
+  // ---------- about mini-tabs ----------
+  safe('about-tabs', () => {
+    const tb = $$('[data-atab]'); if (!tb.length) return;
+    const set = (k) => { tb.forEach(t => t.setAttribute('aria-selected', t.dataset.atab === k)); $$('.apane').forEach(p => p.classList.toggle('on', p.id === 'apane-' + k)); };
+    tb.forEach(t => t.addEventListener('click', () => set(t.dataset.atab))); set('work');
+    const nk = $$('[data-nick]'), nq = $$('[data-nq]');
+    const pick = (i) => { nk.forEach(n => n.setAttribute('aria-expanded', n.dataset.nick === String(i))); nq.forEach(q => q.hidden = q.dataset.nq !== String(i)); };
+    nk.forEach(n => n.addEventListener('click', () => pick(n.dataset.nick))); pick(0);
+  });
 
   // ---------- reveals ----------
   safe('reveal', () => {
@@ -135,7 +176,7 @@
     const track = $('#wins-track'), pin = $('.wins-pin'), cm = $('#case-modal');
     const open = (card) => { $('[data-slot]', cm).innerHTML = ''; $('[data-slot]', cm).appendChild($('template.case', card).content.cloneNode(true)); openModal(cm); };
     $$('.win', track).forEach(c => { c.addEventListener('click', () => open(c)); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); open(c); } }); });
-    const canPin = G && ST && !RM && innerWidth >= 1000;
+    const canPin = false; // tabbed pages: native horizontal scroll with arrows
     if (canPin) {
       pin.classList.add('pinned');
       const dist = () => Math.max(0, track.scrollWidth - innerWidth + 40);
@@ -296,9 +337,9 @@
     const m = $('#cmdk'), inp = $('input', m), ul = $('ul', m); let items = [], sel = 0, res = [];
     const build = () => {
       items = [];
-      $$('.nav-links a, .drawer a').forEach(a => items.push({ t: a.textContent.trim(), k: 'Section', go: () => goTo($(a.getAttribute('href'))) }));
+      $$('.nav-links a').forEach(a => items.push({ t: a.dataset.label, k: 'Section', go: () => route(a.getAttribute('href'), true) }));
       $$('article.win').forEach(w => items.push({ t: $('h3', w).textContent, k: 'Win', go: () => { goTo($('#wins')); setTimeout(() => w.click(), 500); } }));
-      $$('.card').forEach(c => items.push({ t: $('h3', c).textContent, k: 'Build', s: c.dataset.text, go: () => window.__openBuild(c) }));
+      $$('.card').forEach(c => items.push({ t: $('h3', c).textContent, k: 'Build', s: c.dataset.text, go: () => { route('#builds', true); setTimeout(() => window.__openBuild(c), 150); } }));
       $$('.msg').forEach(v => items.push({ t: v.dataset.name + ' — ' + v.dataset.title, k: 'Voice', s: v.dataset.text, go: () => { goTo(v); v.animate?.([{ background: 'rgba(244,185,66,.15)' }, { background: 'transparent' }], { duration: 1800 }); } }));
       $$('.role').forEach(r => items.push({ t: $('h3', r).textContent.replace(/(Current|Next)$/, '').trim(), k: 'Role', go: () => { r.open = true; goTo(r); } }));
       $$('.badge').forEach(b => items.push({ t: $('b', b).textContent, k: 'Credential', go: () => goTo(b) }));

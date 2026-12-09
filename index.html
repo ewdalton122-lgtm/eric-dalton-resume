@@ -18,21 +18,22 @@
 
 <div class="progress" aria-hidden="true"></div>
 <header class="nav" id="nav">
-  <a class="brand" href="#top" aria-label="Eric Dalton — back to top"><img src="assets/img/avatar.webp" alt="" width="34" height="34">Eric <b>Dalton</b></a>
-  <ul class="nav-links">
-    <li><a href="#about" data-nav="about">About</a></li><li><a href="#wins" data-nav="wins">Wins</a></li><li><a href="#method" data-nav="method">Method</a></li><li><a href="#builds" data-nav="builds">What I Build</a></li><li><a href="#performance" data-nav="performance">Performance</a></li><li><a href="#career" data-nav="career">Career</a></li><li><a href="#recognition" data-nav="recognition">Recognition</a></li><li><a href="#credentials" data-nav="credentials">Credentials</a></li>
+  <a class="brand" href="#top" aria-label="Eric Dalton — overview"><img src="assets/img/avatar.webp" alt="" width="34" height="34"><span>Eric <b>Dalton</b></span></a>
+  <ul class="nav-links" role="tablist" aria-label="Site sections">
+    <li><a href="#top" data-tab="overview" data-label="Overview" role="tab" aria-selected="true" class="active"><i>1</i>Overview</a></li><li><a href="#about" data-tab="about" data-label="About" role="tab" aria-selected="false" class=""><i>2</i>About</a></li><li><a href="#wins" data-tab="wins" data-label="Wins" role="tab" aria-selected="false" class=""><i>3</i>Wins</a></li><li><a href="#method" data-tab="approach" data-label="Approach" role="tab" aria-selected="false" class=""><i>4</i>Approach</a></li><li><a href="#builds" data-tab="builds" data-label="Builds" role="tab" aria-selected="false" class=""><i>5</i>Builds</a></li><li><a href="#performance" data-tab="performance" data-label="Performance" role="tab" aria-selected="false" class=""><i>6</i>Performance</a></li><li><a href="#career" data-tab="career" data-label="Career" role="tab" aria-selected="false" class=""><i>7</i>Career</a></li><li><a href="#recognition" data-tab="recognition" data-label="Recognition" role="tab" aria-selected="false" class=""><i>8</i>Recognition</a></li>
   </ul>
   <div class="nav-cta">
     <button class="kbtn" data-cmdk aria-label="Search the site"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg><span>Search</span><kbd>⌘K</kbd></button>
-    <a class="btn btn-primary btn-sm btn-resume" href="Eric-Dalton-Resume-2026-12.pdf" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a>
+    <a class="btn btn-primary btn-sm btn-resume" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a>
     <button class="burger" aria-label="Open menu" data-drawer><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg></button>
   </div>
 </header>
 <nav class="drawer" id="drawer" aria-label="Sections">
   <button class="round x" data-drawer-close aria-label="Close menu"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button>
-  <a href="#about">About</a><a href="#wins">Wins</a><a href="#method">Pursuit Method</a><a href="#since">Since Go-Live</a><a href="#builds">What I Build</a><a href="#performance">Performance</a><a href="#career">Career</a><a href="#recognition">Recognition</a><a href="#credentials">Credentials</a><a href="#ahead">Looking Ahead</a>
+  <a href="#top" data-label="Overview"><i>01</i>Overview</a><a href="#about" data-label="About"><i>02</i>About</a><a href="#wins" data-label="Wins"><i>03</i>Wins</a><a href="#method" data-label="Approach"><i>04</i>Approach</a><a href="#builds" data-label="Builds"><i>05</i>Builds</a><a href="#performance" data-label="Performance"><i>06</i>Performance</a><a href="#career" data-label="Career"><i>07</i>Career</a><a href="#recognition" data-label="Recognition"><i>08</i>Recognition</a>
 </nav>
 <main id="main">
+<div class="chapter ch-overview active" id="ch-overview" data-ch="overview" data-anchor="top" role="tabpanel" aria-label="Overview">
 
 <section class="hero" id="top" aria-label="Introduction">
   <div class="hero-bg" aria-hidden="true"><video data-hero-loop muted loop playsinline preload="none"></video><canvas id="stars"></canvas></div>
@@ -49,7 +50,7 @@
       </div>
       <div class="hero-actions rv" style="--d:.35s">
         <button class="btn btn-primary magnetic" data-film hidden><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l12.5-7.5z" fill="currentColor" stroke="none"/></svg>Watch my story</button>
-        <a class="btn btn-ghost magnetic" href="Eric-Dalton-Resume-2026-12.pdf" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download résumé</a>
+        <a class="btn btn-ghost magnetic" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Download résumé</a>
         <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a>
       </div>
     </div>
@@ -111,6 +112,15 @@
     </div>
   </div>
 </section>
+<div class="ch-end wrap">
+  <nav class="ch-nav" aria-label="Next and previous section">
+    <span></span>
+    <a class="ch-btn next glass" href="#about"><small>Next · 02 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></small><b>About</b></a>
+  </nav>
+  <div class="ch-contact glass"><span><b>Let's talk.</b> Pursuing Principal Solution Engineer, ENTR.</span><div><a class="btn btn-primary btn-sm" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a><a class="btn btn-ghost btn-sm" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a></div></div>
+</div>
+</div><div class="chapter ch-about " id="ch-about" data-ch="about" data-anchor="about" role="tabpanel" aria-label="About">
+
 <section class="sec" id="about" aria-labelledby="about-h">
   <div class="wrap about-grid">
     <div class="collage" aria-hidden="false">
@@ -119,10 +129,23 @@
       <figure class="c3 rv" style="--d:.2s" data-parallax="0.12"><img src="assets/img/trailhead.webp" alt="Eric at Dreamforce Trailhead" loading="lazy"><figcaption>Dreamforce — Trailhead</figcaption></figure>
     </div>
     <div>
-      <div class="sec-head rv"><span class="eyebrow">About me</span><h2 class="h2" id="about-h">The SE who builds the demo <em>before the first call.</em></h2>
-      <p class="lede">From finance at the University of Kentucky to freight sales in Chicago to seven years and four promotions at Salesforce in Atlanta.</p></div>
-      <div class="route glass rv"><div class="stop"><div class="pin"></div><b>Lexington, KY</b><span>University of Kentucky · BBA Finance</span><em>2013–2017</em></div><div class="stop"><div class="pin"></div><b>Chicago, IL</b><span>Account Executive · Schneider</span><em>2018–2019</em></div><div class="stop"><div class="pin"></div><b>Atlanta, GA</b><span>Salesforce · SDR → Lead SE</span><em>2019–today</em></div></div>
-      <div class="prompts"><div class="prompt glass rv" style="--d:0s"><h4>Roots</h4><p>Where you're from, and how finance at UK became sales and tech.</p><span class="pending">[pending: in Eric's words]</span></div><div class="prompt glass rv" style="--d:0.05s"><h4>Drive</h4><p>What drives you, and why Solutions Engineering.</p><span class="pending">[pending: in Eric's words]</span></div><div class="prompt glass rv" style="--d:0.1s"><h4>How I work</h4><p>Three words colleagues would use, or your operating principles.</p><span class="pending">[pending: in Eric's words]</span></div><div class="prompt glass rv" style="--d:0.15000000000000002s"><h4>Off the clock</h4><p>Interests, family, whatever you're comfortable sharing.</p><span class="pending">[pending: in Eric's words]</span></div><div class="prompt glass rv" style="--d:0.2s"><h4>Proudest moment</h4><p>One that isn't a number.</p><span class="pending">[pending: in Eric's words]</span></div><div class="prompt glass rv" style="--d:0.25s"><h4>Fun fact</h4><p>Something people are surprised to learn.</p><span class="pending">[pending: in Eric's words]</span></div></div>
+      <div class="sec-head rv"><span class="eyebrow">About me</span><h2 class="h2" id="about-h">The experience to meet customers <em>where they are.</em></h2>
+      <p class="lede">I'm a Lead Solutions Engineer with seven years and four promotions at Salesforce. I lead with listening, advise with candor, and earn the kind of trust that outlasts any single deal — whether a customer is just getting started or ready to rethink how their whole business runs on AI.</p></div>
+      <div class="route glass rv"><div class="stop "><div class="pin"></div><b>University of Kentucky</b><span>BBA, Finance</span><em>2013–2017</em></div><div class="stop "><div class="pin"></div><b>Salesforce · Atlanta</b><span>SDR → Lead Solutions Engineer · 4 promotions</span><em>2019–today</em></div><div class="stop next"><div class="pin"></div><b>Next</b><span>Principal Solution Engineer, Enterprise</span><em>The goal</em></div></div>
+      <div class="atabs rv" role="tablist" aria-label="More about Eric">
+        <button class="atab" role="tab" id="atab-work" aria-controls="apane-work" aria-selected="true" data-atab="work">How I work</button><button class="atab" role="tab" id="atab-known" aria-controls="apane-known" aria-selected="false" data-atab="known">Known around Salesforce as…</button><button class="atab" role="tab" id="atab-facts" aria-controls="apane-facts" aria-selected="false" data-atab="facts">Fun facts</button>
+      </div>
+      <div class="apane" id="apane-work" role="tabpanel" aria-labelledby="atab-work">
+        <ol class="principles"><li class="principle glass"><span class="pn">01</span><div><b>Listen before I recommend.</b><p>Discovery isn’t a step in the process — it’s the job. I learn how a business really runs, who it serves and what keeps its leaders up at night before I suggest a single thing.</p></div></li><li class="principle glass"><span class="pn">02</span><div><b>Meet customers where they are.</b><p>Every team starts somewhere different. I shape the path around their maturity, their people and their pace, so the plan is one they can actually own.</p></div></li><li class="principle glass"><span class="pn">03</span><div><b>Advise like it’s my business.</b><p>Trust comes from candor. I’ll tell a customer what matters most, what can wait, and where the real value is — even when that’s a smaller first step.</p></div></li><li class="principle glass"><span class="pn">04</span><div><b>Lead with AI, thoughtfully.</b><p>AI is changing how every business works. I help leaders see where agents and data create real value today, and how to get there responsibly.</p></div></li><li class="principle glass"><span class="pn">05</span><div><b>Build once, lift everyone.</b><p>When something works, I turn it into a playbook, guide or tool the whole team can reuse — so one good idea helps many customers.</p></div></li></ol>
+      </div>
+      <div class="apane" id="apane-known" role="tabpanel" aria-labelledby="atab-known">
+        <p class="apane-note">Real nicknames from colleagues' Slack shout-outs. Tap one to see who said it.</p>
+        <div class="nicks"><button class="nick" data-nick="0" aria-expanded="false">a total natural at building customer relationships</button><button class="nick" data-nick="1" aria-expanded="false">the Caitlin Clark of SEs</button><button class="nick" data-nick="2" aria-expanded="false">always 10 steps ahead</button><button class="nick" data-nick="3" aria-expanded="false">the <span title=":goat:">🐐</span></button><button class="nick" data-nick="4" aria-expanded="false">AI extraordinaire</button><button class="nick" data-nick="5" aria-expanded="false">the wizard</button><button class="nick" data-nick="6" aria-expanded="false">the <span title=":magic_wand:">🪄</span> magician</button><button class="nick" data-nick="7" aria-expanded="false">actually Agentforce</button><button class="nick" data-nick="8" aria-expanded="false">a total rockstar</button><button class="nick" data-nick="9" aria-expanded="false">the best damn SE in the game</button></div>
+        <div class="nick-quote glass" aria-live="polite"><blockquote data-nq="0" >“Shoutout to Eric Dalton for being a total natural at building customer relationships!!”<cite>— Madison Jenkins, Manager, Solution Engineering</cite></blockquote><blockquote data-nq="1" hidden>“How does it feel to have the Caitlin Clark of SEs on your team? Because Eric is hitting nothing but net.”<cite>— Vick Mehrotra</cite></blockquote><blockquote data-nq="2" hidden>“<span class="mention">@Eric Dalton</span> This is awesome! You’re always 10 steps ahead!!”<cite>— Ava Eastman, Team Lead, Account SE</cite></blockquote><blockquote data-nq="3" hidden>“<span class="mention">@Eric Dalton</span> is the <span title=":goat:">🐐</span>”<cite>— Shawn Bowlus, New Logo Account Executive</cite></blockquote><blockquote data-nq="4" hidden>“just wanted to give a shoutout to AI extraordinaire Eric Dalton …”<cite>— Yuliana Westover, Lead Solution Engineer</cite></blockquote><blockquote data-nq="5" hidden>“from the wizard <span class="mention">@Eric Dalton</span> for our turnkey agents:”<cite>— Corey LaDow, New Logo Account Executive</cite></blockquote><blockquote data-nq="6" hidden>“… thank the <span title=":magic_wand:">🪄</span> magician <span class="mention">@Eric Dalton</span> for this gem <span title=":pinched_fingers:">🤌</span>”<cite>— Justin Earls, New Logo Account Executive</cite></blockquote><blockquote data-nq="7" hidden>“Convinced Eric is actually Agentforce. Can't even wrap my head around how you just did that Eric.”<cite>— Julia DelSangro, Account Executive</cite></blockquote><blockquote data-nq="8" hidden>“<span class="mention">@Eric Dalton</span> you’re a total rockstar thanks for everything today!!”<cite>— Hayden Florence, New Logo Account Executive</cite></blockquote><blockquote data-nq="9" hidden>“Eric Dalton is the best damn SE in the game.”<cite>— Lars Keeley, Territory Account Executive</cite></blockquote></div>
+      </div>
+      <div class="apane" id="apane-facts" role="tabpanel" aria-labelledby="atab-facts">
+        <div class="facts"><div class="fact glass spot"><b>≈1</b><span>deal per working day</span><p>In FY24 — 234 closed deals in one fiscal year, as Solutions Engineer of the Year.</p></div><div class="fact glass spot"><b>5</b><span>years teaching new hires</span><p>&quot;What's a Salesforce?&quot; — the onboarding session he created in 2021 is still a standing program.</p></div><div class="fact glass spot"><b>57</b><span>colleagues on the wall</span><p>Every shoutout in the Recognition tab is verbatim from a Salesforce Slack channel.</p></div><div class="fact glass spot"><b>20+</b><span>films &amp; microsites</span><p>Customer-facing sites and AI-produced films since October 2026 alone.</p></div><div class="fact glass spot"><b>★★★</b><span>Triple Star Ranger</span><p>The highest tier on Trailhead, Salesforce's learning platform.</p></div><div class="fact glass spot"><b>4</b><span>promotions in 7 years</span><p>SDR → Account Specialist → Solution Engineer → Senior SE → Lead SE.</p></div></div>
+      </div>
     </div>
   </div>
   <div class="rail">
@@ -130,6 +153,15 @@
     <div class="wrap rail-ctrl"><button class="btn btn-ghost btn-sm" data-rail-toggle aria-pressed="false"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14M16 5v14"/></svg>Pause photos</button></div>
   </div>
 </section>
+<div class="ch-end wrap">
+  <nav class="ch-nav" aria-label="Next and previous section">
+    <a class="ch-btn prev glass" href="#top"><small><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg> Previous · 01</small><b>Overview</b></a>
+    <a class="ch-btn next glass" href="#wins"><small>Next · 03 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></small><b>Wins</b></a>
+  </nav>
+  <div class="ch-contact glass"><span><b>Let's talk.</b> Pursuing Principal Solution Engineer, ENTR.</span><div><a class="btn btn-primary btn-sm" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a><a class="btn btn-ghost btn-sm" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a></div></div>
+</div>
+</div><div class="chapter ch-wins " id="ch-wins" data-ch="wins" data-anchor="wins" role="tabpanel" aria-label="Wins">
+
 <section class="sec" id="wins" aria-labelledby="wins-h">
   <div class="wrap sec-head head-row rv">
     <div><span class="eyebrow">Signature accomplishments</span><h2 class="h2" id="wins-h">Deals &amp; moments that <em>defined the career.</em></h2><p class="lede">Selected highlights from $6.5M in career closed ACV. Open any card for the full story.</p></div>
@@ -265,6 +297,15 @@
     </article>
   </div></div>
 </section>
+<div class="ch-end wrap">
+  <nav class="ch-nav" aria-label="Next and previous section">
+    <a class="ch-btn prev glass" href="#about"><small><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg> Previous · 02</small><b>About</b></a>
+    <a class="ch-btn next glass" href="#method"><small>Next · 04 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></small><b>Approach</b></a>
+  </nav>
+  <div class="ch-contact glass"><span><b>Let's talk.</b> Pursuing Principal Solution Engineer, ENTR.</span><div><a class="btn btn-primary btn-sm" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a><a class="btn btn-ghost btn-sm" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a></div></div>
+</div>
+</div><div class="chapter ch-approach " id="ch-approach" data-ch="approach" data-anchor="method" role="tabpanel" aria-label="Approach">
+
 <section class="sec" id="method" aria-labelledby="method-h">
   <div class="wrap method">
     <div class="method-sticky">
@@ -277,6 +318,15 @@
     </div>
   </div>
 </section>
+<div class="ch-end wrap">
+  <nav class="ch-nav" aria-label="Next and previous section">
+    <a class="ch-btn prev glass" href="#wins"><small><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg> Previous · 03</small><b>Wins</b></a>
+    <a class="ch-btn next glass" href="#builds"><small>Next · 05 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></small><b>Builds</b></a>
+  </nav>
+  <div class="ch-contact glass"><span><b>Let's talk.</b> Pursuing Principal Solution Engineer, ENTR.</span><div><a class="btn btn-primary btn-sm" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a><a class="btn btn-ghost btn-sm" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a></div></div>
+</div>
+</div><div class="chapter ch-builds " id="ch-builds" data-ch="builds" data-anchor="builds" role="tabpanel" aria-label="Builds">
+
 <section class="sec" id="since" aria-labelledby="since-h" style="padding-bottom:60px">
   <div class="wrap sec-head head-row rv">
     <div><span class="eyebrow">Since go-live · Oct → Dec 2026</span><h2 class="h2" id="since-h">Ten weeks. <em>Fourteen moments.</em></h2><p class="lede">Wins, builds, demos and team tools since the last version of this site went live on Oct 1. Drag or scroll sideways.</p></div>
@@ -693,6 +743,15 @@
     <div class="more-btn"><button class="btn btn-ghost" data-more hidden>Show all projects <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></button></div>
   </div>
 </section>
+<div class="ch-end wrap">
+  <nav class="ch-nav" aria-label="Next and previous section">
+    <a class="ch-btn prev glass" href="#method"><small><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg> Previous · 04</small><b>Approach</b></a>
+    <a class="ch-btn next glass" href="#performance"><small>Next · 06 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></small><b>Performance</b></a>
+  </nav>
+  <div class="ch-contact glass"><span><b>Let's talk.</b> Pursuing Principal Solution Engineer, ENTR.</span><div><a class="btn btn-primary btn-sm" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a><a class="btn btn-ghost btn-sm" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a></div></div>
+</div>
+</div><div class="chapter ch-performance " id="ch-performance" data-ch="performance" data-anchor="performance" role="tabpanel" aria-label="Performance">
+
 <section class="sec" id="performance" aria-labelledby="perf-h">
   <div class="wrap">
     <div class="sec-head rv"><span class="eyebrow">Revenue performance explorer</span><h2 class="h2" id="perf-h">Fewer deals. <em>Bigger ones.</em></h2><p class="lede">Five fiscal years of closed-won ACV. Switch the view, click a year (or use the arrow keys) to drill in.</p></div>
@@ -712,6 +771,15 @@
     <script type="application/json" id="rev-data">[{"fy":"FY23","period":"Feb 2022 – Jan 2023","acv":573190,"deals":106,"avg":5407,"cum":573190,"role":"Account Specialist → Solution Engineer","head":"Ramp year — closed the first 106 deals of the current run.","partial":false},{"fy":"FY24","period":"Feb 2023 – Jan 2024","acv":2904583,"deals":234,"avg":12413,"cum":3477773,"role":"Solution Engineer","head":"Highest single-year ACV production of any Solutions Engineer in the segment — roughly one closed deal per working day.","partial":false},{"fy":"FY25","period":"Feb 2024 – Jan 2025","acv":1429770,"deals":145,"avg":9860,"cum":4907543,"role":"Solution Engineer → Senior Solutions Engineer","head":"Sustained production while taking on Data Cloud community leadership and the NASA enablement curriculum.","partial":false},{"fy":"FY26","period":"Feb 2025 – Jan 2026","acv":1121180,"deals":121,"avg":9266,"cum":6028723,"role":"Senior Solutions Engineer → Lead Solutions Engineer","head":"Deliberate move upmarket — fewer, larger pursuits as enablement and leadership scope expanded.","partial":false},{"fy":"FY27 YTD","period":"Feb 2026 – Dec 8, 2026","acv":523256,"deals":25,"avg":20930,"cum":6551979,"role":"Lead Solutions Engineer","head":"Partial year. $300K+ closed across three six-figure deals in April, then a $200K competitive win vs. HubSpot (Colen Built) in November; $2.7M+ in open pipeline closing this fiscal year.","partial":true}]</script>
   </div>
 </section>
+<div class="ch-end wrap">
+  <nav class="ch-nav" aria-label="Next and previous section">
+    <a class="ch-btn prev glass" href="#builds"><small><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg> Previous · 05</small><b>Builds</b></a>
+    <a class="ch-btn next glass" href="#career"><small>Next · 07 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></small><b>Career</b></a>
+  </nav>
+  <div class="ch-contact glass"><span><b>Let's talk.</b> Pursuing Principal Solution Engineer, ENTR.</span><div><a class="btn btn-primary btn-sm" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a><a class="btn btn-ghost btn-sm" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a></div></div>
+</div>
+</div><div class="chapter ch-career " id="ch-career" data-ch="career" data-anchor="career" role="tabpanel" aria-label="Career">
+
 <section class="sec" id="career" aria-labelledby="career-h">
   <div class="wrap">
     <div class="sec-head rv"><span class="eyebrow">Career journey</span><h2 class="h2" id="career-h">From SDR to Lead SE — <em>7 years.</em></h2><p class="lede">Four promotions in 7 years at Salesforce, progressing from pipeline generation to leading complex CBS New Logo pursuits at the enterprise level.</p></div>
@@ -733,6 +801,37 @@
       <div class="rb"><p style="color:var(--text)">B2B transportation and logistics sales across the Chicago market.</p><p>Managed a portfolio of B2B accounts for one of North America's largest transportation and logistics providers. Built foundational skills in outbound prospecting, pipeline management, and consultative selling that directly informed the transition into technical SaaS sales.</p><ul><li>Drove revenue growth through consultative, account-planning-led sales motions.</li><li>Built the prospecting and pipeline discipline carried into every Salesforce role since.</li></ul><div style="display:flex;gap:6px;flex-wrap:wrap"></div></div></details></div>
   </div>
 </section>
+<section class="sec" id="credentials" aria-labelledby="cred-h">
+  <div class="wrap">
+    <div class="sec-head rv"><span class="eyebrow">Certifications &amp; specializations</span><h2 class="h2" id="cred-h">Credentials, <em>maintained.</em></h2><p class="lede">Active Salesforce certifications, Trailhead achievements, and product specializations.</p></div>
+    <div class="creds"><div class="tier"><h3>Certifications</h3><div class="badge glass rv ok" style="--d:0s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>Salesforce Certified Administrator</b><small>Salesforce</small><p>Jun 2022 · Credential ID 2347981</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv ok" style="--d:0.06s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>Salesforce Certified Platform App Builder</b><small>Salesforce</small><p>Jul 2022 · Credential ID 2457320 · Maintained Dec 2026 (Winter '26)</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv " style="--d:0.12s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><div><b>Agentforce Specialist</b><small>Salesforce</small><p>FY27 Q4 target</p><span class="st prog">In progress</span><div class="countdown" data-countdown="2027-01-31">Target Jan 31, 2027</div></div></div></div><div class="tier"><h3>Blackbelts &amp; Appointments</h3><div class="badge glass rv ok" style="--d:0s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v4H3z"/><path d="M10 9h4v6h-4z"/><path d="m11 15-2 6M13 15l2 6"/></svg></div><div><b>Revenue Cloud Blackbelt</b><small>Salesforce</small><p>Deep CPQ, quoting, and billing specialization — internal Salesforce product mastery program.</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv " style="--d:0.06s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v4H3z"/><path d="M10 9h4v6h-4z"/><path d="m11 15-2 6M13 15l2 6"/></svg></div><div><b>Data Cloud Blackbelt Captain</b><small>Salesforce — appointed by Sr. Director of Solution Engineering</small><p>Leads the segment's Data Cloud specialist community; monthly cross-cloud strategy sessions.</p><span class="st act">Active</span></div></div></div><div class="tier"><h3>Trailhead</h3><div class="badge glass rv ok" style="--d:0s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div><b>Triple Star Ranger</b><small>Trailhead</small><p>Highest Trailhead tier</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv ok" style="--d:0.06s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h4a3 3 0 0 1 3 3v6"/></svg></div><div><b>Process Automation Specialist</b><small>Trailhead Superbadge</small><p>Hands-on, graded superbadge covering Flow, approval processes, and declarative automation at depth.</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv ok" style="--d:0.12s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></div><div><b>Agentblazer Innovator</b><small>Salesforce</small><p>FY27 Q1 · 2026</p><span class="st ok">Achieved</span></div></div></div></div>
+  </div>
+</section>
+<section class="sec ahead" id="ahead" aria-labelledby="ahead-h">
+  <div class="wrap">
+    <span class="eyebrow rv">Looking ahead</span>
+    <h2 class="h2 rv" id="ahead-h">Next: <em>Principal Solution Engineer,</em> Enterprise.</h2>
+    <p class="lede rv" style="margin:0 auto">A Principal Solution Engineer role in ENTR, bringing a New Logo track record, staffing and recruiting vertical depth, a nearly 4× increase in average deal size, and AI-native selling to larger, multi-stakeholder enterprise pursuits.</p>
+    <div class="goals"><div class="goal glass rv" style="--d:0s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Advance to Principal Solutions Engineer in the ENTR segment</span></div><div class="goal glass rv" style="--d:0.05s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Lead and mentor the next generation of Solutions Engineers</span></div><div class="goal glass rv" style="--d:0.1s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Present at Dreamforce and local Salesforce World Tour events</span></div><div class="goal glass rv" style="--d:0.15000000000000002s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Earn the Agentforce Specialist Certification (FY27 Q4 target)</span></div><div class="goal glass rv" style="--d:0.2s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Expand AI-native selling practices across enterprise pursuits</span></div><div class="goal glass rv" style="--d:0.25s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Continue building as a customer-centric strategist at the forefront of Agentforce and Data Cloud adoption</span></div></div>
+    <div class="tiles"><div class="tile glass rv"><b class="gold">$2.7M+</b><span>Open pipeline closing this FY (as of Dec 8, 2026)</span></div><div class="tile glass rv"><b>FY27 Q4</b><span>Target: Agentforce Specialist certification</span></div><div class="tile glass rv"><b>Principal SE</b><span>The role I'm pursuing next — Enterprise (ENTR)</span></div></div>
+    <div class="contact rv">
+      <a class="btn btn-primary magnetic" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>ewdalton122@gmail.com</a>
+      <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a>
+      <a class="btn btn-ghost magnetic" href="tel:8596086971"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>859-608-6971</a>
+      <a class="btn btn-ghost magnetic" href="https://salesforce.enterprise.slack.com/team/U01G1D5V71U" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Slack</a>
+    </div>
+  </div>
+</section>
+
+<div class="ch-end wrap">
+  <nav class="ch-nav" aria-label="Next and previous section">
+    <a class="ch-btn prev glass" href="#performance"><small><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg> Previous · 06</small><b>Performance</b></a>
+    <a class="ch-btn next glass" href="#recognition"><small>Next · 08 <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></small><b>Recognition</b></a>
+  </nav>
+  
+</div>
+</div><div class="chapter ch-recognition " id="ch-recognition" data-ch="recognition" data-anchor="recognition" role="tabpanel" aria-label="Recognition">
+
 <section class="sec" id="recognition" aria-labelledby="rec-h">
   <div class="wrap">
     <div class="sec-head center rv"><span class="eyebrow">Peer &amp; leadership recognition</span><h2 class="h2" id="rec-h">What colleagues <em>say.</em></h2><p class="lede">Real shout-outs, pulled straight from Salesforce Slack channels — names, titles, and words exactly as posted.</p></div>
@@ -1006,29 +1105,16 @@ Try it out and see for yourself. Thank you Eric, for always going the extra mile
     </div>
   </div>
 </section>
-<section class="sec" id="credentials" aria-labelledby="cred-h">
-  <div class="wrap">
-    <div class="sec-head rv"><span class="eyebrow">Certifications &amp; specializations</span><h2 class="h2" id="cred-h">Credentials, <em>maintained.</em></h2><p class="lede">Active Salesforce certifications, Trailhead achievements, and product specializations.</p></div>
-    <div class="creds"><div class="tier"><h3>Certifications</h3><div class="badge glass rv ok" style="--d:0s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>Salesforce Certified Administrator</b><small>Salesforce</small><p>Jun 2022 · Credential ID 2347981</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv ok" style="--d:0.06s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3 4 6v6c0 5 3.4 8.3 8 9 4.6-.7 8-4 8-9V6z"/><path d="m9 12 2 2 4-4"/></svg></div><div><b>Salesforce Certified Platform App Builder</b><small>Salesforce</small><p>Jul 2022 · Credential ID 2457320 · Maintained Dec 2026 (Winter '26)</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv " style="--d:0.12s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 4 14h7l-1 8 9-12h-7z"/></svg></div><div><b>Agentforce Specialist</b><small>Salesforce</small><p>FY27 Q4 target</p><span class="st prog">In progress</span><div class="countdown" data-countdown="2027-01-31">Target Jan 31, 2027</div></div></div></div><div class="tier"><h3>Blackbelts &amp; Appointments</h3><div class="badge glass rv ok" style="--d:0s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v4H3z"/><path d="M10 9h4v6h-4z"/><path d="m11 15-2 6M13 15l2 6"/></svg></div><div><b>Revenue Cloud Blackbelt</b><small>Salesforce</small><p>Deep CPQ, quoting, and billing specialization — internal Salesforce product mastery program.</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv " style="--d:0.06s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M3 10h18v4H3z"/><path d="M10 9h4v6h-4z"/><path d="m11 15-2 6M13 15l2 6"/></svg></div><div><b>Data Cloud Blackbelt Captain</b><small>Salesforce — appointed by Sr. Director of Solution Engineering</small><p>Leads the segment's Data Cloud specialist community; monthly cross-cloud strategy sessions.</p><span class="st act">Active</span></div></div></div><div class="tier"><h3>Trailhead</h3><div class="badge glass rv ok" style="--d:0s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m12 3 2.7 5.6 6.1.9-4.4 4.3 1 6.1L12 17l-5.4 2.9 1-6.1L3.2 9.5l6.1-.9z"/></svg></div><div><b>Triple Star Ranger</b><small>Trailhead</small><p>Highest Trailhead tier</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv ok" style="--d:0.06s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="6" height="6" rx="1.5"/><rect x="15" y="15" width="6" height="6" rx="1.5"/><path d="M9 6h4a3 3 0 0 1 3 3v6"/></svg></div><div><b>Process Automation Specialist</b><small>Trailhead Superbadge</small><p>Hands-on, graded superbadge covering Flow, approval processes, and declarative automation at depth.</p><span class="st ok">Achieved</span></div></div><div class="badge glass rv ok" style="--d:0.12s"><div class="bi"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M6 6l2.5 2.5M15.5 15.5 18 18M6 18l2.5-2.5M15.5 8.5 18 6"/></svg></div><div><b>Agentblazer Innovator</b><small>Salesforce</small><p>FY27 Q1 · 2026</p><span class="st ok">Achieved</span></div></div></div></div>
-  </div>
-</section>
-<section class="sec ahead" id="ahead" aria-labelledby="ahead-h">
-  <div class="wrap">
-    <span class="eyebrow rv">Looking ahead</span>
-    <h2 class="h2 rv" id="ahead-h">Next: <em>Principal Solution Engineer,</em> Enterprise.</h2>
-    <p class="lede rv" style="margin:0 auto">A Principal Solution Engineer role in ENTR, bringing a New Logo track record, staffing and recruiting vertical depth, a nearly 4× increase in average deal size, and AI-native selling to larger, multi-stakeholder enterprise pursuits.</p>
-    <div class="goals"><div class="goal glass rv" style="--d:0s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Advance to Principal Solutions Engineer in the ENTR segment</span></div><div class="goal glass rv" style="--d:0.05s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Lead and mentor the next generation of Solutions Engineers</span></div><div class="goal glass rv" style="--d:0.1s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Present at Dreamforce and local Salesforce World Tour events</span></div><div class="goal glass rv" style="--d:0.15000000000000002s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Earn the Agentforce Specialist Certification (FY27 Q4 target)</span></div><div class="goal glass rv" style="--d:0.2s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Expand AI-native selling practices across enterprise pursuits</span></div><div class="goal glass rv" style="--d:0.25s"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="m8 12 3 3 5-6"/></svg><span>Continue building as a customer-centric strategist at the forefront of Agentforce and Data Cloud adoption</span></div></div>
-    <div class="tiles"><div class="tile glass rv"><b class="gold">$2.7M+</b><span>Open pipeline closing this FY (as of Dec 8, 2026)</span></div><div class="tile glass rv"><b>FY27 Q4</b><span>Target: Agentforce Specialist certification</span></div><div class="tile glass rv"><b>Principal SE</b><span>The role I'm pursuing next — Enterprise (ENTR)</span></div></div>
-    <div class="contact rv">
-      <a class="btn btn-primary magnetic" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>ewdalton122@gmail.com</a>
-      <a class="btn btn-ghost magnetic" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a>
-      <a class="btn btn-ghost magnetic" href="tel:8596086971"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h4l2 5-2.5 1.5a11 11 0 0 0 6 6L16 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2"/></svg>859-608-6971</a>
-      <a class="btn btn-ghost magnetic" href="https://salesforce.enterprise.slack.com/team/U01G1D5V71U" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M21 12a8 8 0 0 1-11.6 7.1L4 20l1-4.6A8 8 0 1 1 21 12z"/></svg>Slack</a>
-    </div>
-  </div>
-</section>
-<footer><div class="wrap"><span>Eric Dalton · Lead Solutions Engineer · Salesforce · Atlanta, GA</span><div class="fl"><a href="Eric-Dalton-Resume-2026-12.pdf" target="_blank" rel="noopener">Résumé (view)</a><a href="Eric-Dalton-Resume-2026-12.pdf" download="Eric-Dalton-Resume.pdf">Résumé (PDF)</a><a href="#" data-print>Print this page</a><a href="#top">Back to top ↑</a></div></div></footer>
+<div class="ch-end wrap">
+  <nav class="ch-nav" aria-label="Next and previous section">
+    <a class="ch-btn prev glass" href="#career"><small><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg> Previous · 07</small><b>Career</b></a>
+    <a class="ch-btn next glass" href="#top"><small>Back to start <svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg></small><b>Overview</b></a>
+  </nav>
+  <div class="ch-contact glass"><span><b>Let's talk.</b> Pursuing Principal Solution Engineer, ENTR.</span><div><a class="btn btn-primary btn-sm" href="mailto:ewdalton122@gmail.com"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>Email</a><a class="btn btn-ghost btn-sm" href="https://www.linkedin.com/in/eric-dalton-se" target="_blank" rel="noopener"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg>LinkedIn</a><a class="btn btn-ghost btn-sm" href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>Résumé</a></div></div>
+</div>
+</div>
 </main>
+<footer><div class="wrap"><span>Eric Dalton · Lead Solutions Engineer · Salesforce · Atlanta, GA</span><div class="fl"><a href="Eric-Dalton-Resume.pdf?v=10" target="_blank" rel="noopener">Résumé (view)</a><a href="Eric-Dalton-Resume.pdf?v=10" download="Eric-Dalton-Resume.pdf">Résumé (PDF)</a><a href="#" data-print>Print this page</a><a href="#" data-top>Back to top ↑</a></div></div></footer>
 
 <div class="modal" id="case-modal" role="dialog" aria-modal="true" aria-label="Case study"><div class="scrim" data-close></div><div class="panel"><button class="round x" data-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div data-slot></div></div></div>
 <div class="modal" id="build-modal" role="dialog" aria-modal="true" aria-label="Project details"><div class="scrim" data-close></div><div class="panel"><button class="round x" data-close aria-label="Close"><svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 6l12 12M18 6 6 18"/></svg></button><div data-slot></div></div></div>
