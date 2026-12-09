@@ -575,3 +575,6 @@ footer .fl{display:flex;flex-wrap:wrap;gap:18px}
 .fact p{margin:0;font-size:13px;color:var(--muted);line-height:1.45}
 @media (max-width:640px){.facts{grid-template-columns:1fr 1fr}}
 @media print{.js .chapter{display:block!important}.js .apane{display:block}.ch-end,.atabs{display:none}}
+
+.slack-btn img{width:16px;height:16px;flex:none}
+.btn-primary.slack-btn img{filter:drop-shadow(0 0 1px rgba(0,0,0,.35))}
